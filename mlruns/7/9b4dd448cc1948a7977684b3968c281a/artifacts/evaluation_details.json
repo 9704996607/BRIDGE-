@@ -1,0 +1,159 @@
+{
+    "champion_model": "RandomForest",
+    "label_map": {
+        "0": "Poor",
+        "1": "Good"
+    },
+    "selection_basis": "automated multi-criteria selection: accuracy gap strictly below 5.0%, then highest validation accuracy (within tolerance), then smaller model size, lower training time and lower prediction time",
+    "selection_explanation": "Random Forest selected: passed gap rule (< 5.0%); 1 finalist(s) within 1.0 pp of best validation accuracy (87.73%); lowest weighted size/train-time/predict-time cost.",
+    "selection_policy": {
+        "max_accuracy_gap_pct (strictly below)": 5.0,
+        "accuracy_tolerance_pct": 1.0,
+        "weights": {
+            "model_size_mb": 0.3,
+            "training_time_seconds": 0.3,
+            "prediction_time_ms": 0.4
+        },
+        "fallback_used": false,
+        "finalist_ranking": [
+            "RandomForest"
+        ],
+        "selection_data": "training data only (CV validation); test set untouched"
+    },
+    "selection_comparison": {
+        "LogisticRegression": {
+            "model_size_mb": 0.0034151077270507812,
+            "training_time_seconds": 0.016454699999940203,
+            "prediction_time_ms": 2.5269799999978204,
+            "training_accuracy_pct": 84.77801268498943,
+            "validation_accuracy_pct": 84.14557670772676,
+            "accuracy_gap_pct": 0.6324359772626735,
+            "eligible": true,
+            "status": "eligible_but_below_accuracy_tolerance"
+        },
+        "DecisionTree": {
+            "model_size_mb": 0.005351066589355469,
+            "training_time_seconds": 0.005219200000055935,
+            "prediction_time_ms": 2.5204100000019025,
+            "training_accuracy_pct": 89.64059196617336,
+            "validation_accuracy_pct": 86.68085106382979,
+            "accuracy_gap_pct": 2.959740902343569,
+            "eligible": true,
+            "status": "eligible_but_below_accuracy_tolerance"
+        },
+        "RandomForest": {
+            "model_size_mb": 0.3556079864501953,
+            "training_time_seconds": 0.2503497000000152,
+            "prediction_time_ms": 38.88053599999694,
+            "training_accuracy_pct": 90.27484143763213,
+            "validation_accuracy_pct": 87.73348264277715,
+            "accuracy_gap_pct": 2.541358794854986,
+            "eligible": true,
+            "status": "champion"
+        },
+        "GaussianNB": {
+            "model_size_mb": 0.0036249160766601562,
+            "training_time_seconds": 0.005147900000110894,
+            "prediction_time_ms": 2.5050019999980577,
+            "training_accuracy_pct": 86.25792811839324,
+            "validation_accuracy_pct": 85.82082866741321,
+            "accuracy_gap_pct": 0.43709945098002834,
+            "eligible": true,
+            "status": "eligible_but_below_accuracy_tolerance"
+        },
+        "SVM": {
+            "model_size_mb": 0.01583576202392578,
+            "training_time_seconds": 0.047446900000068126,
+            "prediction_time_ms": 2.5183719999995446,
+            "training_accuracy_pct": 84.77801268498943,
+            "validation_accuracy_pct": 84.35162374020157,
+            "accuracy_gap_pct": 0.4263889447878597,
+            "eligible": true,
+            "status": "eligible_but_below_accuracy_tolerance"
+        }
+    },
+    "all_models_test_metrics": {
+        "LogisticRegression": {
+            "accuracy": 0.8235294117647058,
+            "precision": 0.4666666666666667,
+            "recall": 0.35,
+            "f1": 0.4,
+            "precision_macro": 0.6708333333333334,
+            "recall_macro": 0.6345959595959596,
+            "f1_macro": 0.6482758620689655
+        },
+        "DecisionTree": {
+            "accuracy": 0.8571428571428571,
+            "precision": 0.56,
+            "recall": 0.7,
+            "f1": 0.6222222222222222,
+            "precision_macro": 0.7480851063829788,
+            "recall_macro": 0.7944444444444444,
+            "f1_macro": 0.7670696603339091
+        },
+        "RandomForest": {
+            "accuracy": 0.8739495798319328,
+            "precision": 0.5925925925925926,
+            "recall": 0.8,
+            "f1": 0.6808510638297872,
+            "precision_macro": 0.7745571658615137,
+            "recall_macro": 0.8444444444444444,
+            "f1_macro": 0.8011585162080873
+        },
+        "GaussianNB": {
+            "accuracy": 0.8403361344537815,
+            "precision": 0.5333333333333333,
+            "recall": 0.4,
+            "f1": 0.45714285714285713,
+            "precision_macro": 0.7089743589743589,
+            "recall_macro": 0.6646464646464647,
+            "f1_macro": 0.6817733990147783
+        },
+        "SVM": {
+            "accuracy": 0.8235294117647058,
+            "precision": 0.4666666666666667,
+            "recall": 0.35,
+            "f1": 0.4,
+            "precision_macro": 0.6708333333333334,
+            "recall_macro": 0.6345959595959596,
+            "f1_macro": 0.6482758620689655
+        }
+    },
+    "champion_classification_report": {
+        "Poor": {
+            "precision": 0.9565217391304348,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.9214659685863874,
+            "support": 99.0
+        },
+        "Good": {
+            "precision": 0.5925925925925926,
+            "recall": 0.8,
+            "f1-score": 0.6808510638297872,
+            "support": 20.0
+        },
+        "accuracy": 0.8739495798319328,
+        "macro avg": {
+            "precision": 0.7745571658615137,
+            "recall": 0.8444444444444444,
+            "f1-score": 0.8011585162080873,
+            "support": 119.0
+        },
+        "weighted avg": {
+            "precision": 0.8953571766870999,
+            "recall": 0.8739495798319328,
+            "f1-score": 0.8810264887953623,
+            "support": 119.0
+        }
+    },
+    "champion_confusion_matrix": [
+        [
+            88,
+            11
+        ],
+        [
+            4,
+            16
+        ]
+    ]
+}
