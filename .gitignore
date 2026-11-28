@@ -1,3 +1,28 @@
 mlruns/
 pycache/
 *.pyc
+# Virtual environment
+myenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Environment variables
+.env
+.env.*
+
+# Backup files
+pipeline_runner_backup.txt
+
+# DVC cache
+.dvc/cache/
+# Runtime monitoring logs
+data/monitoring/inference_logs.csv
