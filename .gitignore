@@ -41,3 +41,9 @@ src/docker --version.txt
 # Demonstration monitoring logs
 data/monitoring/demo_normal.csv
 data/monitoring/demo_drift.csv
+/artifacts/
+
+# Generated drift monitoring reports
+/reports/drift_alert.md
+/reports/drift_report.html
+/reports/drift_report.json
